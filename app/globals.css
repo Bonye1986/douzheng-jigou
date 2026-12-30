@@ -45,24 +45,24 @@
   --color-warning-soft: var(--warning-soft);
   --color-wechat: var(--wechat);
   --font-sans: var(--font-noto-sans-sc), 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --text-tag: 10px;
-  --text-tag--line-height: 14px;
-  --text-caption: 12px;
-  --text-caption--line-height: 18px;
-  --text-note: 13px;
-  --text-note--line-height: 20px;
-  --text-body: 14px;
-  --text-body--line-height: 22px;
-  --text-title: 16px;
-  --text-title--line-height: 24px;
-  --text-heading: 18px;
-  --text-heading--line-height: 26px;
-  --text-headline: 22px;
-  --text-headline--line-height: 30px;
-  --text-display: 28px;
-  --text-display--line-height: 36px;
-  --text-hero: 36px;
-  --text-hero--line-height: 44px;
+  --text-tag: var(--fs-tag);
+  --text-tag--line-height: var(--lh-tag);
+  --text-caption: var(--fs-caption);
+  --text-caption--line-height: var(--lh-caption);
+  --text-note: var(--fs-note);
+  --text-note--line-height: var(--lh-note);
+  --text-body: var(--fs-body);
+  --text-body--line-height: var(--lh-body);
+  --text-title: var(--fs-title);
+  --text-title--line-height: var(--lh-title);
+  --text-heading: var(--fs-heading);
+  --text-heading--line-height: var(--lh-heading);
+  --text-headline: var(--fs-headline);
+  --text-headline--line-height: var(--lh-headline);
+  --text-display: var(--fs-display);
+  --text-display--line-height: var(--lh-display);
+  --text-hero: var(--fs-hero);
+  --text-hero--line-height: var(--lh-hero);
   --shadow-sm: 0 0 0 1px rgb(36 64 110 / 0.035), 0 1px 2px rgb(36 64 110 / 0.04), 0 6px 18px -6px rgb(36 64 110 / 0.08);
   --shadow-md: 0 0 0 1px rgb(58 130 228 / 0.05), 0 2px 4px rgb(36 64 110 / 0.03), 0 12px 32px -8px rgb(58 130 228 / 0.18);
   --radius-sm: calc(var(--radius) * 0.6);
@@ -209,6 +209,49 @@
   0%, 100% { transform: translateX(0); }
   25% { transform: translateX(-6px); }
   75% { transform: translateX(6px); }
+}
+
+:root {
+  --fs-tag: 10px;
+  --lh-tag: 14px;
+  --fs-caption: 12px;
+  --lh-caption: 18px;
+  --fs-note: 13px;
+  --lh-note: 20px;
+  --fs-body: 14px;
+  --lh-body: 22px;
+  --fs-title: 16px;
+  --lh-title: 24px;
+  --fs-heading: 18px;
+  --lh-heading: 26px;
+  --fs-headline: 22px;
+  --lh-headline: 30px;
+  --fs-display: 28px;
+  --lh-display: 36px;
+  --fs-hero: 36px;
+  --lh-hero: 44px;
+}
+
+/* Mini-program screens use a larger scale so 375pt renders read like a real WeChat page. */
+.mini-screen {
+  --fs-tag: 11px;
+  --lh-tag: 16px;
+  --fs-caption: 13px;
+  --lh-caption: 20px;
+  --fs-note: 14px;
+  --lh-note: 22px;
+  --fs-body: 15px;
+  --lh-body: 24px;
+  --fs-title: 17px;
+  --lh-title: 26px;
+  --fs-heading: 19px;
+  --lh-heading: 28px;
+  --fs-headline: 24px;
+  --lh-headline: 32px;
+  --fs-display: 30px;
+  --lh-display: 38px;
+  --fs-hero: 38px;
+  --lh-hero: 46px;
 }
 
 @utility bg-brand-page {
